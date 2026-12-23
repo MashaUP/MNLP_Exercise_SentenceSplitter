@@ -1,0 +1,9 @@
+nltk>=3.9
+scikit-learn
+spacy>=3.7
+
+# Only for the notebooks
+torch
+transformers
+matplotlib
+jupyterlab

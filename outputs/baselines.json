@@ -1,0 +1,126 @@
+{
+  "eng": {
+    "dev": {
+      "NLTK": {
+        "lines": 4240,
+        "continuations": 1244,
+        "pair": {
+          "precision": 0.6367,
+          "recall": 0.4606,
+          "f1": 0.5345
+        },
+        "line": {
+          "precision": 0.723,
+          "recall": 0.9904,
+          "f1": 0.8358
+        }
+      },
+      "spaCy": {
+        "lines": 4240,
+        "continuations": 1244,
+        "pair": {
+          "precision": 0.6647,
+          "recall": 0.4445,
+          "f1": 0.5328
+        },
+        "line": {
+          "precision": 0.7511,
+          "recall": 0.9751,
+          "f1": 0.8485
+        }
+      }
+    },
+    "test": {
+      "NLTK": {
+        "lines": 6053,
+        "continuations": 2028,
+        "pair": {
+          "precision": 0.6891,
+          "recall": 0.4635,
+          "f1": 0.5542
+        },
+        "line": {
+          "precision": 0.7788,
+          "recall": 0.9911,
+          "f1": 0.8722
+        }
+      },
+      "spaCy": {
+        "lines": 6053,
+        "continuations": 2028,
+        "pair": {
+          "precision": 0.7253,
+          "recall": 0.4517,
+          "f1": 0.5567
+        },
+        "line": {
+          "precision": 0.8052,
+          "recall": 0.9803,
+          "f1": 0.8841
+        }
+      }
+    }
+  },
+  "ita": {
+    "dev": {
+      "NLTK": {
+        "lines": 3680,
+        "continuations": 2038,
+        "pair": {
+          "precision": 0.8932,
+          "recall": 0.525,
+          "f1": 0.6613
+        },
+        "line": {
+          "precision": 0.9181,
+          "recall": 0.9735,
+          "f1": 0.945
+        }
+      },
+      "spaCy": {
+        "lines": 3680,
+        "continuations": 2038,
+        "pair": {
+          "precision": 0.9972,
+          "recall": 0.3435,
+          "f1": 0.5109
+        },
+        "line": {
+          "precision": 0.9963,
+          "recall": 0.9338,
+          "f1": 0.964
+        }
+      }
+    },
+    "test": {
+      "NLTK": {
+        "lines": 3349,
+        "continuations": 1559,
+        "pair": {
+          "precision": 0.9028,
+          "recall": 0.4349,
+          "f1": 0.587
+        },
+        "line": {
+          "precision": 0.9336,
+          "recall": 0.9917,
+          "f1": 0.9617
+        }
+      },
+      "spaCy": {
+        "lines": 3349,
+        "continuations": 1559,
+        "pair": {
+          "precision": 0.9926,
+          "recall": 0.2598,
+          "f1": 0.4118
+        },
+        "line": {
+          "precision": 0.9957,
+          "recall": 0.8845,
+          "f1": 0.9368
+        }
+      }
+    }
+  }
+}
