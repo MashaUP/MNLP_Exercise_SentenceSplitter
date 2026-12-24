@@ -34,8 +34,8 @@ The trained models were chosen *and* scored on dev, so their numbers are slightl
 ## Run it
 
 ```bash
-git clone https://github.com/MashaUP/MNLP_Exercise_SentenceSplitter.git
-cd MNLP_Exercise_SentenceSplitter
+git clone https://github.com/MashaUP/Sentence_Splitter.git
+cd Sentence_Splitter
 pip install -r requirements.txt
 python -m spacy download en_core_web_sm
 python -m spacy download it_core_news_sm
